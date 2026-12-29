@@ -1,0 +1,224 @@
+.box-tray {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.box-tray-header,
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.box-counter,
+.invoice-status {
+  font-size: 0.85rem;
+  color: var(--accent-gold);
+  font-weight: 500;
+}
+
+.box-slots {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.65rem;
+}
+
+.box-slot {
+  min-height: 76px;
+  border: 1px dashed rgba(212, 175, 55, 0.4);
+  border-radius: 4px;
+  padding: 0.65rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: rgba(10, 10, 11, 0.6);
+  font-size: 0.85rem;
+}
+
+.box-slot.filled {
+  border-style: solid;
+  border-color: var(--accent-gold);
+  background-color: #1b1912;
+}
+
+.slot-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.slot-remove {
+  align-self: flex-start;
+  margin-top: 0.35rem;
+  background: transparent;
+  border: none;
+  color: var(--accent-gold);
+  font-size: 0.75rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.catalog-section {
+  margin-bottom: 2.5rem;
+}
+
+.catalog-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.crystal-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 600px) {
+  .crystal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.crystal-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.95rem 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.crystal-card.selected {
+  border-color: var(--accent-gold);
+  background-color: #1c1911;
+}
+
+.crystal-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.crystal-name {
+  font-weight: 500;
+  color: var(--text-white);
+}
+
+.crystal-price {
+  font-size: 0.9rem;
+  color: var(--accent-gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-select {
+  background: transparent;
+  color: var(--text-white);
+  border: 1px solid var(--accent-gold);
+  padding: 0.45rem 0.85rem;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.crystal-card.selected .btn-select {
+  background-color: var(--accent-gold);
+  color: var(--bg-black);
+  font-weight: 600;
+}
+
+.btn-select:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Invoice */
+.invoice-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--accent-gold);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+
+.invoice-items {
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.75rem 0;
+  margin-bottom: 1rem;
+}
+
+.invoice-item,
+.invoice-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  font-size: 0.95rem;
+}
+
+.invoice-empty {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0.35rem 0;
+}
+
+.invoice-total {
+  margin-top: 0.4rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+  font-variant-numeric: tabular-nums;
+}
+
+.invoice-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.btn-buy {
+  flex: 1;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-buy:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-clear {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 0.8rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.btn-clear:hover {
+  color: var(--text-white);
+  border-color: var(--text-white);
+}
+
+.order-confirmation {
+  margin-top: 1rem;
+  color: var(--accent-gold);
+  font-size: 0.95rem;
+  min-height: 1.2em;
+}
